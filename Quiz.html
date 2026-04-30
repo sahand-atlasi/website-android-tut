@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Premium – AndroED</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<script>
+function checkAnswer(button, isCorrect) {
+    const options = button.parentElement.querySelectorAll(".option");
+
+    options.forEach(opt => opt.disabled = true);
+
+    if (isCorrect) {
+        button.classList.add("correct");
+    } else {
+        button.classList.add("wrong");
+    }
+}
+</script>
+
+<body>
+
+<header>
+<div class="container header-content">
+<a class="logo" href="index.html">AndroED</a>
+<nav>
+<ul>
+<li><a href="learn.html">Learn</a></li>
+<li><a href="Quiz.html">Quiz</a></li>
+<li><a href="about.html">About</a></li>
+</ul>
+</nav>
+</div>
+</header>
+
+<section class="hero hero-Quiz">
+<h1>Quiz Time</h1><br>
+<p><br><br><br><br>Let's see what you learned</p>
+</section>
+
+<section class="section-bg">
+<div class="container card-grid">
+
+<section class="quiz-section">
+    <h2>Test Your Android Knowledge</h2>
+
+    <!-- Quiz 1 -->
+    <div class="quiz-card">
+        <h3>1. Which component is responsible for performing background tasks in Android?</h3>
+
+        <button class="option" onclick="checkAnswer(this, false)">Activity</button>
+        <button class="option" onclick="checkAnswer(this, true)">Service</button>
+        <button class="option" onclick="checkAnswer(this, false)">Broadcast Receiver</button>
+        <button class="option" onclick="checkAnswer(this, false)">Content Provider</button>
+    </div>
+
+    <!-- Quiz 2 -->
+    <div class="quiz-card">
+        <h3>2. Which component of the Java API Framework is responsible for managing the application lifecycle and the navigation back stack?</h3>
+
+        <button class="option" onclick="checkAnswer(this, true)">Activity Manager</button>
+        <button class="option" onclick="checkAnswer(this, false)">Notification Manager </button>
+        <button class="option" onclick="checkAnswer(this, false)">Content Provider </button>
+        <button class="option" onclick="checkAnswer(this, false)"> Resource Manager</button>
+    </div>
+
+    <div class="quiz-card">
+        <h3>3. 2. What is the purpose of the principe of the least privilege in Android security?
+</h3>
+
+        <button class="option" onclick="checkAnswer(this, false)">To give the system apps more power than user-installed apps</button>
+        <button class="option" onclick="checkAnswer(this, false)">To allow the system to terminate apps that are not in use </button>
+        <button class="option" onclick="checkAnswer(this, true)">To ensure an app only has access to the components it needs for its job </button>
+        <button class="option" onclick="checkAnswer(this, false)"> To minimise the amount of battery an app uses</button>
+    </div>
+</section>
+
+
+<footer>
+<div class="container footer-grid">
+    <div class="footer-column qr-column">
+    <h3>Scan me</h3>
+
+    <img src="images/qr-site.avif" 
+         alt="Scan to open the website"
+         class="qr-code">
+
+    <p>Download our app for more quiz</p>
+</div>
+
+<div>
+<h3>AndroED</h3>
+<p>Focused on Android Education.</p><br>
+<p>(A Unibo project)</p>
+</div>
+<div>
+<h3>Pages</h3>
+<a href="learn.html">Learn</a>
+<a href="Quiz.html">Quiz</a>
+<a href="about.html">About</a>
+</div>
+<div>
+<h3>Resources</h3>
+<a href="#">Documentation</a>
+<a href="#">Blog</a>
+<a href="#">Support</a>
+</div>
+</div>
+</footer>
+
+</body>
+</html>

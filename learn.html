@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Learn More</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+<div class="container header-content">
+<a class="logo" href="index.html">AndroED</a>
+<nav>
+<ul>
+<li><a href="learn.html">Learn</a></li>
+<li><a href="Quiz.html">Quiz</a></li>
+<li><a href="about.html">About</a></li>
+</ul>
+</nav>
+</div>
+</header>
+
+<section class="hero hero-learn hero-small">
+<div class="hero-content">
+<h1><r><br><br><br><br><br><br>Android Architecture </h1>
+<p>The Android platform is built as a stack of software layers. Click on any layer below to learn more about its role in the system.</p>
+</div>
+</section>
+<section class="section-bg">
+<div class="container card-grid two-cols">
+
+<div class="accordion-card">
+    <button class="accordion-header">
+        <span class="accordion-title">Linux Kernel</span>
+        <span class="accordion-icon">+</span>
+    </button>
+
+    <div class="accordion-body">
+        <p>
+            The Linux kernel is the lowest layer of the Android architecture and provides the core operating system functionality. It is responsible for process and memory management, device drivers, and power management, which are required for the correct operation of the Android platform.
+            Android’s use of the Linux kernel is closely related to its security model. Each application runs as a separate Linux user with a unique User ID (UID). This approach enables process isolation and application sandboxing at the operating system level, preventing unauthorized access to data and system resources.
+            Using a mature and widely adopted kernel allows Android to run on different hardware architectures while maintaining stability and a secure multi-process environment.
+        </p>
+    </div>
+</div>
+
+<div class="accordion-card">
+    <button class="accordion-header">
+        <span class="accordion-title">Hardware Abstraction Layer (HAL)</span>
+        <span class="accordion-icon">+</span>
+    </button>
+
+    <div class="accordion-body">
+        <p>
+            The Hardware Abstraction Layer (HAL) sits between the Linux kernel and the higher levels of the Android system. Its purpose is to provide a consistent interface to hardware components, such as the camera, sensors, and audio devices, without exposing hardware-specific details to the Android framework.
+
+By introducing this layer, Android separates hardware-dependent implementations from the rest of the system. This allows the Android framework to remain unchanged across different devices, while hardware manufacturers can supply their own implementations of the HAL for specific components.
+
+As a result, HAL plays a key role in ensuring hardware independence and portability of the Android platform across a wide range of devices.
+        </p>
+    </div>
+</div>
+
+
+<div class="accordion-card">
+    <button class="accordion-header">
+        <span class="accordion-title">Android Runtime (ART)</span>
+        <span class="accordion-icon">+</span>
+    </button>
+
+    <div class="accordion-body">
+        <p>
+           Android Runtime (ART) is responsible for executing Android applications. Apps are written in Java or Kotlin and compiled into bytecode, which ART translates into native machine code that can be run directly on the device.
+
+This execution model improves application performance and efficiency compared to interpretation alone. ART also manages memory allocation and garbage collection, working closely with the Linux kernel to handle processes and system resources during app execution.
+
+By providing a dedicated runtime environment, ART ensures consistent application behavior across devices while supporting the performance requirements of the Android platform.
+        </p>
+    </div>
+</div>
+
+
+<div class="accordion-card">
+    <button class="accordion-header">
+        <span class="accordion-title">Native C/C++ Libraries</span>
+        <span class="accordion-icon">+</span>
+    </button>
+
+    <div class="accordion-body">
+        <p>
+            This layer contains native libraries written in C and C++ that support key parts of the Android system. Several core components, including ART and HAL, rely on these libraries to provide low-level functionality.
+
+Android exposes some native capabilities through higher-level APIs, so applications can benefit from these libraries without interacting with them directly. A typical example is graphics support, where OpenGL ES is available to apps through the Android framework.
+
+When native code is required, Android provides the NDK, allowing developers to access certain platform libraries from C or C++.
+        </p>
+    </div>
+</div>
+
+<div class="accordion-card">
+    <button class="accordion-header">
+        <span class="accordion-title">Java API Framework</span>
+        <span class="accordion-icon">+</span>
+    </button>
+
+    <div class="accordion-body">
+        <p>
+           The Java API Framework provides the set of APIs that applications use to interact with the Android system. It defines how apps access system services such as activity management, resources, notifications, and location in a controlled and consistent way.
+
+Instead of communicating directly with lower-level components, applications rely on this framework to request system functionality. This design enforces security boundaries and helps maintain stability across different devices and Android versions.
+        </p>
+    </div>
+</div>
+
+
+<div class="accordion-card">
+    <button class="accordion-header">
+        <span class="accordion-title">System Apps and Applications</span>
+        <span class="accordion-icon">+</span>
+    </button>
+
+    <div class="accordion-body">
+        <p>
+            System apps and user applications operate at the top of the Android architecture. System apps provide essential functionality such as phone services, messaging, and device settings, while user apps are installed by users to perform specific tasks.
+
+Both system and user applications are built using the same Java API Framework and follow the same application model. They run in separate processes managed by the Android system, which ensures isolation between apps and controlled access to system resources.
+        </p>
+    </div>
+</div>
+
+
+</div>
+</section>
+
+<section class="hero hero-learn2 hero-small hero-blue">
+<div class="hero-content">
+<h1>Core Application Components</h1>
+<p>Android applications are built using four fundamental components. Click on each card to expand and learn more.</p>
+</div>
+</section>
+
+<div class="accordion-card">
+    <button class="accordion-header">
+        <span class="accordion-title">Activity</span>
+        <span class="accordion-icon">+</span>
+    </button>
+
+    <div class="accordion-body">
+        <p>
+           An Activity represents a single screen with a user interface. Android manages each activity through a defined lifecycle, handling creation, pause, resume, and destruction in response to user actions and system events.
+
+Activities are the main entry point for user interaction and must be declared in the application manifest.
+    </div>
+</div>
+
+<div class="accordion-card">
+    <button class="accordion-header">
+        <span class="accordion-title">Service</span>
+        <span class="accordion-icon">+</span>
+    </button>
+
+    <div class="accordion-body">
+        <p>
+            A Service is a component used to perform operations in the background without a user interface. It is designed for tasks that should continue running even when the user is not actively interacting with the application.
+
+Services are commonly used for long-running operations such as data synchronization or background processing.
+        </p>
+    </div>
+</div>
+
+
+<div class="accordion-card">
+    <button class="accordion-header">
+        <span class="accordion-title">Content Provider</span>
+        <span class="accordion-icon">+</span>
+    </button>
+
+    <div class="accordion-body">
+        <p>
+           A Content Provider manages access to a structured set of data. It defines how data can be queried, inserted, updated, or deleted, and enables data sharing between applications in a controlled way.
+
+This component is commonly used when multiple applications need to access the same data source.
+        </p>
+    </div>
+</div>
+
+<div class="accordion-card">
+    <button class="accordion-header">
+        <span class="accordion-title">Broadcast Receiver</span>
+        <span class="accordion-icon">+</span>
+    </button>
+
+    <div class="accordion-body">
+        <p>
+           A Broadcast Receiver allows an application to respond to system-wide events. These events can be triggered by the system or by other applications, such as changes in network connectivity or battery status.
+
+Broadcast receivers do not provide a user interface and are used to react to specific events when they occur. 
+        </p>
+    </div>
+</div>
+
+<footer>        Focused on Android Education <br>
+
+    You can find more information on the following free sources:
+
+1. https://developer.android.com/develop - official Android for Developers page
+2. https://developer.android.com/courses - official Android training courses
+3. https://roadmap.sh/android - community-based roadmap of learning subjects and materials on Android
+</footer>
+<script src="js/script.js"></script>
+</body>
+</html>

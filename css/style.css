@@ -1,0 +1,363 @@
+:root {
+    --primary: #4f46e5;
+    --dark: #0f172a;
+    --light: #f8fafc;
+    --gray: #64748b;
+    --radius: 14px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: system-ui, sans-serif;
+    background: var(--light);
+    color: var(--dark);
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* HEADER */
+
+header {
+    background: white;
+    border-bottom: 1px solid #e5e7eb;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 0;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    color: var(--primary);
+    text-decoration: none;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--dark);
+}
+
+/* HERO */
+
+.hero {
+    min-height: 60vh;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+.hero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(15,23,42,0.7);
+}
+
+.hero::before,
+.hero::after {
+    display: none !important;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+}
+
+.hero-large {
+    min-height: 90vh;
+}
+
+.hero-medium {
+    min-height: 65vh;
+}
+
+.hero-small {
+    min-height: 45vh;
+}
+
+.hero-blue::after {
+    background: rgba(37, 99, 235, 0.6);
+}
+
+.hero-green::after {
+    background: rgba(22, 163, 74, 0.6);
+}
+
+.hero-purple::after {
+    background: rgba(147, 51, 234, 0.6);
+}
+
+.hero-red::after {
+    background: rgba(201, 3, 3, 0.6);
+}
+/* Hero backgrounds */
+.hero-home { background-image: url("../images/hero-home.jpg"); }
+.hero-learn { background-image: url("../images/hero-learn.jpg"); }
+.hero-learn2 { background-image: url("../images/hero-learn2.jpg"); }
+.hero-Quiz { background-image: url("../images/hero-Quiz.jpg"); }
+.hero-about { background-image: url("../images/hero-about.jpg"); }
+.hero-card1 { background-image: url("../images/hero-card-1.jpg"); }
+
+/* SECTIONS */
+
+.section-bg {
+    background-image: url("../images/section-bg.jpg");
+    background-size: cover;
+    background-position: center;
+    padding: 80px 0;
+}
+
+.section-bg {
+    min-height: 300px;
+}
+/* CARDS */
+
+.card-grid {
+    display: grid;
+    gap: 24px;
+}
+
+.card-grid.two-cols {
+    grid-template-columns: repeat(2, 1fr);
+}
+
+
+.card {
+    background: white;
+    border-radius: var(--radius);
+    padding: 20px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.233);
+    cursor: pointer;
+}
+
+.card img {
+    width: 22%;
+    border-radius: var(--radius);
+    margin-bottom: 12px;
+}
+
+.card h3 {
+    margin-bottom: 8px;
+}
+
+.card p {
+    color: var(--gray);
+    font-size: 0.95rem;
+}
+
+.card {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 16px;
+    padding: 24px;
+    color: white;
+}
+.card {
+    background: rgba(57, 56, 119, 0.13);
+    border-radius: 16px;
+    padding: 24px;
+}
+
+.card h3 {
+    color: #111;
+}
+
+.card p {
+    color: #333;
+}
+
+
+
+/* EXPANDABLE */
+
+.expandable-content {
+    display: none;
+    margin-top: 10px;
+}
+
+.expandable.active .expandable-content {
+    display: block;
+}
+
+/* FOOTER */
+
+footer {
+    background: var(--dark);
+    color: #cbd5f5;
+    padding: 60px 0;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 40px;
+}
+
+footer h3 {
+    margin-bottom: 12px;
+}
+
+footer a {
+    color: #cbd5f5;
+    text-decoration: none;
+    display: block;
+    margin-bottom: 6px;
+}
+
+footer a:hover {
+    color: white;
+}
+/* ACCORDION CARDS */
+.accordion-card {
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    margin-bottom: 16px;
+    overflow: hidden;
+}
+
+.accordion-header {
+    width: 100%;
+    background: transparent;
+    border: none;
+    padding: 20px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 1.05rem;
+    font-weight: 600;
+    cursor: pointer;
+    color: #0f172a;
+}
+
+.accordion-header:hover {
+    background: #f8fafc;
+}
+
+.accordion-icon {
+    font-size: 1.5rem;
+    transition: transform 0.3s ease;
+}
+
+/* BODY */
+.accordion-body {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.4s ease;
+    padding: 0 24px;
+}
+
+.accordion-body p {
+    padding-bottom: 16px;
+    color: #475569;
+    line-height: 1.6;
+}
+
+/* OPEN STATE */
+.accordion-card.active .accordion-body {
+    max-height: 300px; /* increase if content is longer */
+    padding-top: 10px;
+}
+
+.accordion-card.active .accordion-icon {
+    transform: rotate(45deg);
+}
+.preformatted {
+    white-space: pre;
+}
+.quiz-section {
+    max-width: 900px;
+    margin: 80px auto;
+    padding: 20px;
+}
+
+.quiz-section h2 {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.quiz-card {
+    background: rgba(255,255,255,0.9);
+    padding: 30px;
+    border-radius: 16px;
+    margin-bottom: 30px;
+}
+
+.quiz-card h3 {
+    margin-bottom: 20px;
+}
+
+.option {
+    display: block;
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 12px;
+    border: 2px solid #ddd;
+    border-radius: 10px;
+    background: white;
+    cursor: pointer;
+    text-align: left;
+    font-size: 16px;
+}
+
+.option:hover {
+    background: #f3f3f3;
+}
+
+/* Result styles */
+.option.correct {
+    background: #d4edda;
+    border-color: #28a745;
+    color: #155724;
+}
+
+.option.wrong {
+    background: #f8d7da;
+    border-color: #dc3545;
+    color: #721c24;
+}
+
+.qr-column {
+    text-align: center;
+}
+
+.qr-code {
+    width: 120px;
+    height: auto;
+    margin: 15px auto;
+    display: block;
+}
+
+.qr-column p {
+    font-size: 14px;
+    color: #ccc;
+}
